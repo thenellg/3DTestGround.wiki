@@ -1,0 +1,5 @@
+### August 2020
+## 8/29/2020
+Today I finally uploaded everything to GitHub and set all of this up. Before today, I built this project so that I could have a test bed for a bunch of different concepts. That's what this is going to be. Whether or not I turn this into an actual game is TBD but of course, there is the chance. So let's talk a little about what I've done so far.
+
+I built a **custom 3D character movement script** that works within the general gravity of the world which is currently set a (0, -45, 0). I wanna change that back to -9.81 but I need to redo my character controller to account for that before I do. I also set up a **teleportation door script** so that a player may enter a door frame and come out of it in a different location. I also have the set ups made for figuring out wall running and moving platforms. However, my _character controller_ in character movement doesn't account for the physics of these objects so I need to rewrite that script. Currently, I'm thinking of doing it with _rigidbody_ movement but I need to do some more research before I nail anything down.
