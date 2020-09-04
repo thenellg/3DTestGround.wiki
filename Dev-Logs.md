@@ -1,0 +1,11 @@
+##  August 2020
+### 8/29/2020
+Today I finally uploaded everything to GitHub and set all of this up. Before today, I built this project so that I could have a test bed for a bunch of different concepts. That's what this is going to be. Whether or not I turn this into an actual game is TBD but of course, there is the chance. So let's talk a little about what I've done so far.
+
+I built a **custom 3D character movement script** that works within the general gravity of the world which is currently set a (0, -45, 0). I wanna change that back to -9.81 but I need to redo my character controller to account for that before I do. I also set up a **teleportation door script** so that a player may enter a door frame and come out of it in a different location. I also have the set ups made for figuring out wall running and moving platforms. However, my _character controller_ in character movement doesn't account for the physics of these objects so I need to rewrite that script.
+
+I've started on that script using rigidbody movement. I'm struggling a lot on this but we're getting some progress. I finally have good horizontal movement based around camera location. What I'm struggling with however is gravity. Because I'm moving the character using velocity, gravity isn't affecting the character in the same way. Or at least, that's my current theory. I've got more work to do porting my character controller to this movement but it will be worth it for everything I want to do with this project. It will allow me a lot more freedom. If I keep working at this current rate, it will probably take me a few more days to finish adjusting my code into the new movement. (Jumping and the gravity issue will take the most time.)
+
+## September 2020
+### 9/4/2020
+I took some time off from the game but came back with a passion today. I fixed the issues I was having with gravity with some spaghetti code and implemented sprinting. I still need to tweak the sprinting so I have the right speeds like I had last time, but I'm getting there. This rigidbody movement I am working with is certainly more annoying than I initially planned. However, I'm close to done with the controller. Jumping is the next big thing to do and hopefully, I'll work on that tonight or tomorrow.
